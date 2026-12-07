@@ -11,7 +11,7 @@ author_profile: true
 ### Computational Platform
 * Dell Precision 7920 Tower: CPU: Intel Xeon Silver 4216, GPU: Nvidia RTX A4500 (x2)    
 * Mac Studios: M2 Ultra 24-core CPU, 60-core GPU, 32-core Neural Engine, 128-GB Unified Memory
-* Desktops: CPU: Intel i7-12700/i7-14700, GPU: Nvidia GeForce RTX 3090/4060
+* Desktops: CPU: Intel i7-12700/i7-14700/Core Ultra 7, GPU: Nvidia GeForce RTX 3090/4060/5070/5070Ti
 * HPC Nodes: CPU: Intel Xeon E5-2680 CPUs (28-core), GPU: NVIDIA GeForce RTX 2080 Ti (x4), RAM: 512 GB
 
 ### High-Precision Optical Tracking System
