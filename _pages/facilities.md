@@ -29,7 +29,7 @@ author_profile: true
 * Unitree 4D LiDAR
 
 ### Drone Swarm
-* DJI Tello (16 drones)
+* Ryze Tello (16 drones)
 
 ### Quanser Autonomous Vehicles Research Studio
 * Quanser QDrones (8 drones)
